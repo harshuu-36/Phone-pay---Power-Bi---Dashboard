@@ -2,17 +2,6 @@
 
 > **An interactive Power BI dashboard for analyzing PhonePe payment transactions, user behavior, transaction trends, and business insights through dynamic visualizations.**
 
-<p align="center">
-  <img src="Dashboard screenshot.png" alt="PhonePe Payment Insights Dashboard" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
-  <img src="https://img.shields.io/badge/Data%20Analytics-Project-6A1B9A?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Interactive-Visualization-blue?style=for-the-badge">
-</p>
-
 ---
 
 # 📌 Project Overview
